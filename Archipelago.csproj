@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AssemblyName>Archipelago</AssemblyName>
+  </PropertyGroup>
+
+<ItemGroup>
+  <Reference Include="Assembly-CSharp">
+    <HintPath>F:\SteamLibrary\steamapps\common\7 Days To Die\7DaysToDie_Data\Managed\Assembly-CSharp.dll</HintPath>
+  </Reference>
+
+  <Reference Include="UnityEngine.CoreModule">
+    <HintPath>F:\SteamLibrary\steamapps\common\7 Days To Die\7DaysToDie_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+  </Reference>
+
+  <Reference Include="HarmonyLib">
+    <HintPath>F:\SteamLibrary\steamapps\common\7 Days To Die\Mods\0_TFP_Harmony\0Harmony.dll</HintPath>
+  </Reference>
+
+  <PackageReference Include="WebSocketSharp" Version="1.0.3-rc11" />
+</ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="_decomp\**\*.cs" />
+    <Compile Remove="dll_backup_inspection\**\*.cs" />
+    <Compile Remove="dll_current_inspection\**\*.cs" />
+    <Compile Remove="Recipe_decompile\**\*.cs" />
+  </ItemGroup>
+
+</Project>
