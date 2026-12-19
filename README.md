@@ -72,3 +72,19 @@ Goals are configurable through the yaml, all of which require you to complete 10
 
 ## AI disclosure
  I use AI to clean up code and catch mistakes I've made, and to help me pinpoint where problems i come across lie, As well as to make targeted changes. The AP implementation and design decisions are entirely my own.
+
+## Source Code
+
+This repository includes the source code for the 7 Days To Die Archipelago implementation.
+
+APWorld: The APWorld/ folder contains the Python source for world generation, items, locations, options, and progression logic.
+
+C# Mod: The Archipelago.cs, Archipelago.csproj, and modinfo.xml files in the repository root contain the game's mod source code and project configuration.
+
+Building the C# Mod
+
+The C# project targets .NET Framework 4.8 and references assemblies provided by the 7 Days To Die game installation and the TFP Harmony mod.
+
+The project currently uses local file paths for these dependencies, so developers will need to adjust the references in Archipelago.csproj to match their own installation before building.
+
+The compiled mod DLL is distributed separately with the releases.
